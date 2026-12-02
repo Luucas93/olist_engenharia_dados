@@ -10,9 +10,9 @@ Atuar como engenheiros de dados seniores, cncebendo e implementando desacoplamen
 
 O projeto contempla três frentes principais:
 
-- *Modelagem dimensional:* transformação da estrutura relacional em um Star Schema.
-- *Qualidade e governança:* implementação de regras de validação e tratamento de registros.
-- *Persistência e otimização:* utilização de Apache Parquet e comparação de desempenho entre diferentes formatos de armazenamento.
+- *Módulo A: Modelagem Dimensional (Star Schema):* transformação da estrutura relacional em um Star Schema.
+- *Módulo B: Qualidade de Dados como Código (Data Quality):* implementação de regras de validação e tratamento de registros.
+- *Módulo C: Persistência Colunar & Otimização* utilização de Apache Parquet e comparação de desempenho entre diferentes formatos de armazenamento.
 
 ## 🛠️ Tecnologias utilizadas
 
