@@ -14,6 +14,7 @@ O projeto contempla três frentes principais:
 - *Módulo B: Qualidade de Dados como Código (Data Quality):* implementação de regras de validação e tratamento de registros.
 - *Módulo C: Persistência Colunar & Otimização* utilização de Apache Parquet e comparação de desempenho entre diferentes formatos de armazenamento.
 
+
 ## 🛠️ Tecnologias utilizadas
 
 - Python
@@ -23,6 +24,7 @@ O projeto contempla três frentes principais:
 - SQL
 - Apache Parquet
 - Google Colab
+
 
 ## 🏗️ Arquitetura e modelagem de dados
 
@@ -49,6 +51,7 @@ A granularidade da tabela fato corresponde a um item de pedido, identificado pel
 | Dimensão vendedor | 3.095 |
 | Dimensão tempo | 774 |
 
+
 ## 🔎 Qualidade e governança de dados
 
 Foram implementadas regras de validação utilizando Python e Pandas, contemplando:
@@ -67,6 +70,7 @@ Foram implementadas regras de validação utilizando Python e Pandas, contemplan
 | Total avaliado | 112.098 |
 
 Todos os registros avaliados foram aprovados pelas regras implementadas.
+
 
 ## ⚡ Persistência e benchmark
 
@@ -101,6 +105,7 @@ Tempos medianos de execução:
 
 O Parquet seletivo apresentou melhor desempenho em duas das três consultas. Na consulta de contagem de entidades, o modelo relacional apresentou o menor tempo.
 
+
 ## 📊 Principais resultados
 
 - Implementação de um modelo dimensional com quatro dimensões.
@@ -109,11 +114,13 @@ O Parquet seletivo apresentou melhor desempenho em duas das três consultas. Na 
 - Melhor desempenho do Parquet seletivo em duas das três consultas analisadas.
 - Comparação experimental entre diferentes estratégias de armazenamento e consulta.
 
+
 ## 📚 Fonte dos dados
 
 OLIST – Brazilian E-Commerce Public Dataset by Olist - https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
 ---
+
 
 ## 👨‍💻 Autores
 
