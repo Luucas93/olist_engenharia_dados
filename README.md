@@ -24,6 +24,7 @@ O projeto contempla três frentes principais:
 - SQL
 - Apache Parquet
 - Google Colab
+- Kaggle (Base de Dados)
 
 
 ## 🏗️ Arquitetura e modelagem de dados
